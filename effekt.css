@@ -1,0 +1,59 @@
+Body {
+Background-color: white;
+Font-family: Georgia,serif;
+Display: flex;
+Align-items: center;
+Justify-content: center;
+Margin: 100px;
+Flex-direction: column;
+Font-size: 1.2em;
+}
+.rainbow-img {
+Width: 450px;
+Height:200px;
+}
+
+Header {
+Color: #CB380D;
+Text-align: center;
+Fon-weight: bold;
+}
+Header p {
+Color: #6E5858;
+Font-size: 1.5em;
+}
+H2 {
+Color: #18C6B6;
+}
+H3 {
+Color: #FA6282;
+Margin: 5px 0 2px;
+Font-size: 1.5em;
+}
+.rainbow-container {
+Display: flex;
+Justify-content: center;
+Align-items: center;
+Gap: 15px;
+Margin-top: 50px;
+}
+Button {
+Padding: 10px 20px ;
+Border: none;
+Color: white;
+Font-size: 16px;
+Font-weight: bold;
+Cursor: pointer;
+Border-radius: 5px;
+Transition: transform 0.3s;
+}
+Button:hover {
+Transform: scale(1.1);
+}
+.red {background-color: red; }
+.yellow {background-color: yellow; }
+.orange {background-color: orange; }
+.green {background-color: green; }
+.blue {background-color: blue; }
+.indigo {background-color: indigo; }
+.violet {background-color: violet; }

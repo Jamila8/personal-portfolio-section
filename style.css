@@ -1,0 +1,59 @@
+Body {
+Font-family: Arial,sans-serif;
+Margin: 0;
+Background: #D1F2EB;
+Color: #1E8449;
+}
+Header {
+Background: #52BE80;
+Color: #0B5345;
+Text-align: center;
+Padding: 2rem;
+}
+.about {
+Display: flex;
+Align-items: center;
+Padding: 2rem;
+Margin: 1rem;
+Border-radius: 8px;
+}
+.about img {
+Width: 150px;
+Border-radius: 10%;
+Margin-right: 2rem;
+}
+.projects {
+Padding: 2rem;
+}
+.project-card {
+Background: white;
+Padding: 1rem;
+Margin: 1rem 0;
+Border-radius: 8px;
+}
+.project-card img {
+Width: 100%;
+Height: auto;
+Object-fit: cover;
+}
+.project-card button {
+Background: #F39C12;
+Font-family: Arial,sans-serif;
+Width: 120px;
+Height: 40px;
+Color: white;
+}
+.project-card button:hover {
+Cursor: pointer;
+Transition: 0.3s ease;
+Font-size: 15px;
+Transform: scale(1,1);
+}
+
+Footer {
+Background: #E3E7E9;
+Color: #515A5A;
+Text-align: center;
+Padding: 1rem;
+}
+

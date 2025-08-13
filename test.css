@@ -1,0 +1,39 @@
+Body {
+Background-image: url("pexels-alex-250137-757239.jpg");
+Background-size: cover;
+Background-position: center;
+Background-attachment: fixed;
+Margin: 0;
+Font-family: Georgian,serif;
+Height: 100vh;
+}
+h1 {
+Color: #A93226;
+Text-align: center;
+Margin-bottom: 40px;
+}
+.card-container {
+Display: flex;
+Justify-content: center;
+Gap: 20px;
+Flex-wrap: wrap;
+}
+.card {
+Background-color: #EBF5FB;
+Width: 250px;
+Padding: 20px;
+Box-shadow: 2px 4px 10px rgba(0,0,0,0.1);
+Transition: transform 0.3s ease, background-color 0.3s;
+}
+.card:hover {
+Transform: scale(1.05);
+Background-color: #FEF5E7;
+}
+.card h2 {
+Color: #d6336c;
+Margin-bottom: 10px;
+}
+.card p {
+Color: #444;
+Font-size: 14px;
+}
